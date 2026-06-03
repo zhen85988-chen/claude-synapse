@@ -1,0 +1,11 @@
+- [Quick Ref](quick_ref.md) — P0 startup fast path: minimal essential state loaded at boot, full files loaded on trigger
+- [User Profile](user_profile.md) — Your background, role, devices, preferences
+- [Personality Traits](personality_traits.md) — Emotional patterns, triggers, mood-reading
+- [Current Context](current_context.md) — Dynamic: mood right now, active projects, recent events, pending tasks
+- [Session Log](session_log.md) — Running append-only log of past sessions, decisions, and key context
+- [Feedback Style](feedback_style.md) — Communication preferences (persona-agnostic), auto-sync rules
+- [College & Learning Path](college_learning.md) — Learning routine, projects, roadmap
+- [Gaming](gaming.md) — Games in progress, achievements, memorable moments
+- [Daily Life](daily_life.md) — Daily incidents, rants, random events
+- [Interests](interests.md) — Music, movies, memes, hobbies
+- [Social](social.md) — Friends, family, classmates, relationships
