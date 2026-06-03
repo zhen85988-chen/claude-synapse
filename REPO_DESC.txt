@@ -1,0 +1,1 @@
+Persistent memory kernel for Claude Code. Tiered P0/P1/P2 storage, five-tone emotional spectrum, trigger-based lazy loading (75% less startup tokens), heartbeat crash protection, cross-file auto-reconciliation. Your AI remembers who you are.

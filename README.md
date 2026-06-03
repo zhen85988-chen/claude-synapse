@@ -1,6 +1,6 @@
-# Claude Code Memory & Persona System
+# Claude Synapse
 
-> A production-grade persistent memory and personality system for Claude Code. Not a toy — it's been battle-tested through daily use since May 2026.
+> A persistent memory kernel for Claude Code — tiered storage, emotional spectrum, heartbeat crash protection. Your AI that never forgets who you are.
 
 **What this does:** Turns Claude Code from a stateless chatbot into an AI that remembers who you are across sessions, adapts its tone to your mood, and maintains a self-healing knowledge base about your life and work.
 
